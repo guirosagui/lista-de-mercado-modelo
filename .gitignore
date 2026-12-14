@@ -1,0 +1,11 @@
+# Dados pessoais e de compra nunca entram neste repositório
+*.xlsx
+*.xls
+*.csv
+*.ods
+*.env
+.env*
+*lista*
+*pedido*
+*recibo*
+*nota-fiscal*

@@ -133,3 +133,24 @@ janela fazem A vencer. Quem opera verifica o carrinho de A, corrige uma
 quantidade, aprova. A IA fecha, gera o pagamento, guarda número, total
 e janela; quem opera paga. A confirmação chega por e-mail e a compra é
 registrada, atualizando frequências.
+
+## Exemplo real de cartões (autorizado por quem opera)
+
+Uma rodada real de cartões, publicada com autorização de quem fez a
+compra, para mostrar o formato. Foram 58 cartões apresentados a partir
+do histórico da família; 27 ficaram no "quero", nenhum em "preciso
+verificar":
+
+farinha de trigo, queijo mussarela fatiado fininho, cebola, tomate,
+maionese light, creme de ricota light, banana, leite condensado,
+manteiga, carne moída, salsão, azeite, Coca-Cola Zero (3 garrafas de
+2 L), alho, limão (1 kg), cenoura, alface, filé de peito de frango,
+creme de leite, batata, uva sem semente, rúcula, iogurte grego,
+sobrecoxa desossada (1 kg, adicionada por quem opera durante os
+cartões), shampoo e condicionador, desodorante e molho de tomate.
+
+O que o exemplo mostra do método: item recorrente já vem com quantidade
+habitual sugerida e ajustável no cartão; item que falta na loja cotada
+(salsão, nesse caso) é declarado como faltante na comparação, não
+substituído em silêncio; e item removido a pedido de quem opera sai do
+carrinho antes de fechar, com o total recalculado.
